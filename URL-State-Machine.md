@@ -1,5 +1,4 @@
-# The URL State Machine
-The URL parser uses the state machine described in the WHATWG URL specification to parse the input. The default state is the Scheme Start State. The starting state can change based on which setter is used. An image of the state machine can be seen below.
+The URL parser uses the state machine described in the WHATWG URL specification to parse the input. The default state is the Scheme Start State. The starting state can change based on which of the `URL`'s setters is used. An image of the state machine can be seen below.
 
 When input is passed to `URL`'s constructor or `URL`'s `href` setter, the state machine begins in the default state, Scheme Start State.
 
