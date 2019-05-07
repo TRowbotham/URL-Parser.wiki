@@ -1,5 +1,5 @@
 Welcome to the PHP URL-Parser's wiki.
 
-See our list of [common issues](Common-Issues.md).
+See our list of [common issues](Common-Issues).
 
-Checkout the high level overview of the [Url State Machine](URL-State-Machine.md).
+Checkout the high level overview of the [Url State Machine](URL-State-Machine).
