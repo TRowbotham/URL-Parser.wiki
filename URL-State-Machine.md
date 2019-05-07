@@ -10,7 +10,7 @@ When setting `URL`'s `host` or `hostname` attributes, the state machine will bei
 
 When setting `URL`'s `port` attribute, the state machine will begin in the Port State.
 
-When setting `URL`'s ``pathname` attribute, the state machine will begin in the Path Start State.
+When setting `URL`'s `pathname` attribute, the state machine will begin in the Path Start State.
 
 When setting `URL`'s search attribute, the state machine will begin in the Query State.
 
