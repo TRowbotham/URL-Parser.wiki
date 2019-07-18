@@ -6,13 +6,13 @@ When setting `URL`'s `protocol` attribute, the state machine begins in the Schem
 
 `URL`'s `username` and `password` attribute setters do not use the state machine.
 
-When setting `URL`'s `host` or `hostname` attributes, the state machine will being in the Host or Hostname States, respectively.
+When setting `URL`'s `host` or `hostname` attributes, the state machine will begin in the Host or Hostname States, respectively.
 
 When setting `URL`'s `port` attribute, the state machine will begin in the Port State.
 
 When setting `URL`'s `pathname` attribute, the state machine will begin in the Path Start State.
 
-When setting `URL`'s search attribute, the state machine will begin in the Query State.
+When setting `URL`'s `search` attribute, the state machine will begin in the Query State.
 
 When setting `URL`'s `hash` attribute, the state machine will begin in the Fragment State.
 
