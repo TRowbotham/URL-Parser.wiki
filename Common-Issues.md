@@ -1,4 +1,4 @@
-## URIs without trailing slashes
+## Schemes without trailing slashes in URIs
 This affects common URL-like strings such as `mailto:`, `javascript:`, `urn:`, and others. For example:
 
 ```php
