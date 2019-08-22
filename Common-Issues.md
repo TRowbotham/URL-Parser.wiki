@@ -31,3 +31,36 @@ Valid domain names are limited to between 1 and 253 bytes, not including the roo
 
 ## IPv6 link-local addresses/IPv6 addresses with zone ids
 The URL specification does not support link-local addresses. Please see this [discussion](https://www.w3.org/Bugs/Public/show_bug.cgi?id=27234#c2) for more context.
+
+## Minimum ICU version
+This library depends on the `intl` extension. Behind the scenes, the `intl` extension relies on the [ICU](https://site.icu-project.org) library. This library depends on features introduced in ICU version 4.6, making 4.6 the minimum required version. PHP versions prior to 7.4, however, can still be built with an ICU version as low as 4.0. Starting with PHP 7.4, the minimum ICU version that PHP can be built with will be raised to 50.1.
+
+### Finding the ICU version of your PHP installation
+1) If you have access to the PHP command-line, you could type `php --ri intl`, which would produce something like the following:
+    ```bash
+    intl
+
+    Internationalization support => enabled
+    version => 1.1.0
+    ICU version => 57.1
+    ICU Data version => 57.1
+
+    Directive => Local Value => Master Value
+    intl.default_locale => no value => no value
+    intl.error_level => 0 => 0
+    intl.use_exceptions => 0 => 0
+    ```
+
+2) Alternatively, you could print out the `INTL_ICU_VERSION` constant:
+    ```php
+    <?php
+    echo INTL_ICU_VERSION; // This will print a string such as "4.2.1"
+    ```
+
+3) Finally, you could also print out the information of your PHP installation using the `phpinfo()` function. You will need to scroll down and find the table labled "intl" and within that table, will be a row with the ICU version.
+    ```php
+    <?php
+    phpinfo();
+    ```
+### What can I do if my version of ICU is less than 4.6?
+You will need to contact your administrator, hosting provider, or other party that is responsible for the version of PHP that you are using and kindly ask them to use a version of PHP built with a more recent version of the ICU library. PHP 7.2+ SHOULD be using an ICU version of at least 4.6 due to the [deprecation](https://www.php.net/manual/en/migration72.deprecated.php#migration72.deprecated.INTL_IDNA_VARIANT_2003-variant) of the `INTL_IDNA_VARIANT_2003` constant, but there is no hard requirement to do so.
